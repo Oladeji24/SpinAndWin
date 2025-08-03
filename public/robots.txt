@@ -1,0 +1,40 @@
+User-agent: *
+Allow: /
+Allow: /winners
+Allow: /terms
+Allow: /privacy
+Allow: /register
+Allow: /login
+
+Disallow: /admin/
+Disallow: /wallet/
+Disallow: /games/history
+Disallow: /games/stake
+Disallow: /home
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://spinandwin.ng/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Allow specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
